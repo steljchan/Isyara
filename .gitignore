@@ -1,0 +1,64 @@
+# ===== Unity (project di root repo) =====
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/Assets/Plugins/Editor/JetBrains*
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+sysinfo.txt
+crashlytics-build.properties
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+.utmp/
+
+# Hasil build Android
+*.apk
+*.aab
+*.unitypackage
+*.app
+/Assets/Plugins/Android/*.androidlib/build/
+
+# Paket besar diunduh manual setiap anggota (lihat Packages/PAKET_MANUAL.md)
+/Packages/*.tgz
+
+# Rahasia: JANGAN di-commit
+*.keystore
+*.jks
+keystore_password.txt
+.env
+
+# ===== Python (data_prep, anim_prep) =====
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+data_prep/dataset/
+data_prep/output/
+data_prep/*.csv
+anim_prep/videos/
+anim_prep/output/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
