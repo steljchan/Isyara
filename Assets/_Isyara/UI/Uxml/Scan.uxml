@@ -1,0 +1,69 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../Uss/Theme.uss" />
+    <Style src="../Uss/Scan.uss" />
+    <ui:VisualElement name="root" class="screen scan" picking-mode="Ignore">
+        <ui:VisualElement name="safe-top" picking-mode="Ignore">
+            <ui:VisualElement class="topbar" picking-mode="Ignore">
+                <ui:Button name="btn-kembali" text="" class="btn-reset back-btn">
+                    <ui:VisualElement class="icon ic-back" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:VisualElement name="chip" class="chip is-hidden">
+                    <ui:VisualElement class="chip__box">
+                        <ui:Label name="lbl-huruf" text="B" class="chip__huruf font-huruf" />
+                    </ui:VisualElement>
+                    <ui:Label name="lbl-kata" text="BOLA" class="chip__kata font-bold" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="hint" class="hint is-hidden" picking-mode="Ignore">
+            <ui:Label text="Arahkan kamera ke kartu" class="hint__label font-bold" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="bottom" class="bottom" picking-mode="Ignore">
+            <ui:VisualElement class="avatar-row" picking-mode="Ignore">
+                <ui:VisualElement class="avatar-pill">
+                    <ui:Button name="btn-avatar-laki" text="" class="btn-reset avatar-opt">
+                        <ui:VisualElement class="icon avatar-opt__icon ic-boy" picking-mode="Ignore" />
+                    </ui:Button>
+                    <ui:Button name="btn-avatar-perempuan" text="" class="btn-reset avatar-opt is-selected">
+                        <ui:VisualElement class="icon avatar-opt__icon ic-girl" picking-mode="Ignore" />
+                    </ui:Button>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="sheet" class="sheet">
+                <ui:VisualElement class="sheet__row">
+                    <ui:Button name="btn-ulangi" text="" class="btn-reset round-btn round-btn--ulangi">
+                        <ui:VisualElement class="round-btn__circle" picking-mode="Ignore">
+                            <ui:VisualElement class="icon round-btn__icon ic-replay" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                        <ui:Label text="Ulangi" class="round-btn__label font-medium" picking-mode="Ignore" />
+                    </ui:Button>
+                    <ui:Button name="btn-pelan" text="" class="btn-reset round-btn round-btn--pelan">
+                        <ui:VisualElement class="round-btn__circle" picking-mode="Ignore">
+                            <ui:Label text="½×" class="label-setengah font-bold" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                        <ui:Label text="Pelan" class="round-btn__label font-medium" picking-mode="Ignore" />
+                    </ui:Button>
+                    <ui:Button name="btn-putar" text="" class="btn-reset round-btn round-btn--putar">
+                        <ui:VisualElement class="round-btn__circle" picking-mode="Ignore">
+                            <ui:VisualElement class="icon round-btn__icon ic-putar" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                        <ui:Label text="Putar" class="round-btn__label font-medium" picking-mode="Ignore" />
+                    </ui:Button>
+                    <ui:Button name="btn-mute" text="" class="btn-reset round-btn round-btn--mute">
+                        <ui:VisualElement class="round-btn__circle" picking-mode="Ignore">
+                            <ui:VisualElement class="icon round-btn__icon ic-mute" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                        <ui:Label name="lbl-mute" text="Mute" class="round-btn__label font-medium" picking-mode="Ignore" />
+                    </ui:Button>
+                </ui:VisualElement>
+                <ui:Button name="btn-coba" text="" class="btn-reset cta">
+                    <ui:VisualElement class="icon ic-hand-small" picking-mode="Ignore" />
+                    <ui:Label text="Coba Tirukan" class="cta__label font-bold" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:VisualElement name="safe-bottom" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

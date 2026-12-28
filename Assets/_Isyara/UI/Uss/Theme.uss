@@ -1,0 +1,51 @@
+/* ISYARA - tema dasar UI Toolkit.
+   Warna dari CLAUDE.md bagian 11. Ukuran px mengikuti frame Figma 393 x 852 (iPhone 14/15 Pro),
+   karena PanelSettings memakai Reference Resolution 393 x 852. */
+.screen {
+    --cream: #FFF7EC;
+    --ink: #1F2A44;
+    --blue: #2F80ED;
+    --orange: #FF8A3D;
+    --yellow: #FFC93C;
+    --green: #2DBE6C;
+    --purple: #8B5CF6;
+    --pink: #FF7EB6;
+    --white: #FFFFFF;
+
+    flex-grow: 1;
+    color: var(--ink);
+    -unity-font-definition: url("../../Art/Fonts/Fredoka-SemiBold.ttf");
+    font-size: 16px;
+}
+
+.font-bold   { -unity-font-definition: url("../../Art/Fonts/Fredoka-Bold.ttf"); }
+.font-medium { -unity-font-definition: url("../../Art/Fonts/Fredoka-Medium.ttf"); }
+.font-huruf  { -unity-font-definition: url("../../Art/Fonts/Andika-Bold.ttf"); }
+
+/* Reset gaya bawaan Button Unity (selector dobel supaya menang dari tema bawaan) */
+.unity-button.btn-reset {
+    margin: 0;
+    padding: 0;
+    border-width: 0;
+    border-radius: 0;
+    background-color: rgba(0, 0, 0, 0);
+    -unity-text-align: upper-left;
+    white-space: normal;
+    transition-property: scale;
+    transition-duration: 0.08s;
+}
+.unity-button.btn-reset:hover,
+.unity-button.btn-reset:focus,
+.unity-button.btn-reset:active {
+    background-color: rgba(0, 0, 0, 0);
+    border-color: rgba(0, 0, 0, 0);
+}
+.unity-button.btn-reset:active { scale: 0.96 0.96; }
+
+.icon {
+    -unity-background-scale-mode: scale-to-fit;
+    flex-shrink: 0;
+}
+
+.safe-area { flex-grow: 1; }
+.is-hidden { display: none; }
