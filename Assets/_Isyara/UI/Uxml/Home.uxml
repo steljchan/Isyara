@@ -1,0 +1,45 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../Uss/Theme.uss" />
+    <Style src="../Uss/Home.uss" />
+    <ui:VisualElement name="root" class="screen home">
+        <ui:VisualElement class="decor decor--pink" picking-mode="Ignore" />
+        <ui:VisualElement class="decor decor--dot" picking-mode="Ignore" />
+        <ui:VisualElement class="decor decor--mint" picking-mode="Ignore" />
+        <ui:VisualElement class="decor decor--lilac" picking-mode="Ignore" />
+        <ui:VisualElement name="safe-area" class="safe-area">
+            <ui:VisualElement class="home__content">
+                <ui:VisualElement class="header">
+                    <ui:VisualElement name="logo" class="logo icon" />
+                    <ui:Label text="ISYARA" class="brand font-bold" />
+                </ui:VisualElement>
+                <ui:VisualElement class="greeting">
+                    <ui:Label name="lbl-sapaan" text="Halo!" class="greeting__text font-bold" />
+                    <ui:VisualElement class="greeting__wave icon" />
+                </ui:VisualElement>
+                <ui:Button name="btn-scan" text="" class="btn-reset menu-card menu-card--blue">
+                    <ui:VisualElement class="menu-card__top" picking-mode="Ignore">
+                        <ui:VisualElement class="icon ic-scan" picking-mode="Ignore" />
+                        <ui:Label text="Aa" class="label-aa font-bold" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:Label text="Scan Kartu" class="menu-card__title font-bold" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button name="btn-latihan" text="" class="btn-reset menu-card menu-card--orange">
+                    <ui:VisualElement class="menu-card__top" picking-mode="Ignore">
+                        <ui:VisualElement class="icon ic-hand" picking-mode="Ignore" />
+                        <ui:VisualElement class="icon ic-camera" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:Label text="Latihan" class="menu-card__title font-bold" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button name="btn-progres" text="" class="btn-reset progress-card">
+                    <ui:VisualElement class="icon ic-star" picking-mode="Ignore" />
+                    <ui:VisualElement class="progress-card__col" picking-mode="Ignore">
+                        <ui:Label name="lbl-progres" text="0/36" class="progress-card__label font-bold" picking-mode="Ignore" />
+                        <ui:VisualElement class="progress-track" picking-mode="Ignore">
+                            <ui:VisualElement name="progress-fill" class="progress-fill" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

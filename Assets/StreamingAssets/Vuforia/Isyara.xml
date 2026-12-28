@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="kartu_z" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_y" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_x" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_w" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_v" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_u" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_t" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_s" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_r" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_q" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_p" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_o" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_n" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_m" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_l" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_k" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_j" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_i" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_h" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_g" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_f" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_e" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_d" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_c" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_b" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_a" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_10" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_9" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_8" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_7" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_6" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_5" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_4" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_3" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_2" size="0.105000 0.148016" />
+    <ImageTarget name="kartu_1" size="0.105000 0.148016" />
+  </Tracking>
+</QCARConfig>

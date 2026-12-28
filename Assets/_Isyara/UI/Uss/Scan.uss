@@ -1,0 +1,86 @@
+/* Latar transparan: gambar kamera AR (Vuforia) tampil di belakang UI. */
+.scan { background-color: rgba(0, 0, 0, 0); }
+
+.topbar { flex-direction: row; justify-content: space-between; align-items: center; padding: 14px 20px; }
+
+.unity-button.back-btn,
+.unity-button.back-btn:hover,
+.unity-button.back-btn:active, .unity-button.back-btn:focus {
+    width: 42px; height: 42px; border-radius: 21px;
+    background-color: var(--white);
+    align-items: center; justify-content: center;
+}
+.ic-back { width: 22px; height: 22px; background-image: url("../../Art/UI/Icons/ic_back.png"); }
+
+.chip {
+    height: 41px; border-radius: 21px; background-color: var(--white);
+    flex-direction: row; align-items: center; padding: 0 20px 0 6px;
+}
+.chip__box { width: 29px; height: 29px; border-radius: 8px; background-color: var(--blue); align-items: center; justify-content: center; }
+.chip__huruf { color: var(--white); font-size: 18px; -unity-text-align: middle-center; }
+.chip__kata { font-size: 16px; margin-left: 18px; letter-spacing: 1px; }
+
+.hint {
+    position: absolute; left: 0; right: 0; top: 42%;
+    align-items: center;
+}
+.hint__label {
+    background-color: rgba(31, 42, 68, 0.8); color: var(--white);
+    font-size: 16px; padding: 10px 18px; border-radius: 20px;
+}
+
+.bottom { position: absolute; left: 0; right: 0; bottom: 0; }
+
+.avatar-row { flex-direction: row; justify-content: flex-end; padding-right: 16px; margin-bottom: 14px; }
+.avatar-pill {
+    flex-direction: row; align-items: center; justify-content: space-between;
+    width: 71px; height: 37px; padding: 0 3px; border-radius: 19px;
+    background-color: rgba(255, 255, 255, 0.92);
+}
+.unity-button.avatar-opt, .unity-button.avatar-opt:hover, .unity-button.avatar-opt:active, .unity-button.avatar-opt:focus {
+    width: 31px; height: 31px; border-radius: 16px; align-items: center; justify-content: center;
+}
+.unity-button.avatar-opt.is-selected { background-color: var(--pink); }
+.avatar-opt__icon { width: 20px; height: 20px; -unity-background-image-tint-color: #8FA6BF; }
+.avatar-opt.is-selected .avatar-opt__icon { -unity-background-image-tint-color: var(--white); }
+.ic-boy  { background-image: url("../../Art/UI/Icons/ic_boy.png"); }
+.ic-girl { background-image: url("../../Art/UI/Icons/ic_girl.png"); }
+
+.sheet {
+    background-color: var(--white);
+    border-top-left-radius: 34px; border-top-right-radius: 34px;
+    padding: 22px 24px 18px 24px;
+}
+.sheet__row { flex-direction: row; justify-content: space-around; }
+
+.unity-button.round-btn, .unity-button.round-btn:hover, .unity-button.round-btn:active, .unity-button.round-btn:focus {
+    width: 72px; align-items: center; flex-direction: column;
+}
+.round-btn__circle { width: 60px; height: 60px; border-radius: 30px; align-items: center; justify-content: center; border-width: 0; border-color: rgba(0,0,0,0); }
+.round-btn__icon { width: 30px; height: 30px; }
+.round-btn__label { font-size: 13px; margin-top: 6px; -unity-text-align: middle-center; }
+
+.round-btn--ulangi .round-btn__circle { background-color: #DDF5E7; }
+.round-btn--pelan  .round-btn__circle { background-color: #ECE6FF; }
+.round-btn--putar  .round-btn__circle { background-color: #FFE3EC; }
+.round-btn--mute   .round-btn__circle { background-color: #FFF1C9; }
+
+.ic-replay { background-image: url("../../Art/UI/Icons/ic_replay.png"); }
+.ic-putar  { background-image: url("../../Art/UI/Icons/ic_putar.png"); }
+.ic-mute   { background-image: url("../../Art/UI/Icons/ic_mute.png"); }
+.round-btn--mute.is-muted .ic-mute { background-image: url("../../Art/UI/Icons/ic_sound.png"); }
+.label-setengah { font-size: 20px; color: #7C4DDB; -unity-text-align: middle-center; }
+
+/* Pelan aktif: cincin ungu */
+.round-btn.is-on .round-btn__circle { border-width: 3px; border-color: var(--purple); }
+
+/* Tombol nonaktif saat belum ada kartu */
+.unity-button.round-btn:disabled, .unity-button.cta:disabled { opacity: 0.4; }
+
+.unity-button.cta, .unity-button.cta:hover, .unity-button.cta:active, .unity-button.cta:focus {
+    height: 62px; margin-top: 18px; border-radius: 18px;
+    background-color: var(--orange);
+    flex-direction: row; align-items: center; justify-content: center;
+}
+.ic-hand-small { width: 24px; height: 24px; background-image: url("../../Art/UI/Icons/ic_hand_small.png"); }
+.cta__label { font-size: 18px; margin-left: 8px; }
